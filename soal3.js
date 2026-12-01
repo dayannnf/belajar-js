@@ -20,16 +20,17 @@ function secondLargest(arr) {
             kedua = arr[i];        // angka ini jadi juara 2
         }
     }                              // akhir loop, kembali ke atas dengan i berikutnya
-
+    console.log("terbesar:", terbesar, "| kedua:", kedua);
     // Setelah semua elemen diperiksa: kalau juara 2 tidak pernah terisi...
     if (kedua === -Infinity) {
         return null;               // ...kirim null dan fungsi BERHENTI di sini
     }
-    return kedua;                  // kalau terisi, kirim angkanya dan fungsi selesai
+    return kedua;         // kalau terisi, kirim angkanya dan fungsi selesai
 }
 
 // Tes 1: array biasa dengan angka kembar. Harus 7
 console.log("Tes 1 [4, 9, 2, 9, 7] -> hasil:", secondLargest([4, 9, 2, 9, 7]), "| seharusnya: 7");
+console.log("Tes 1 [2,2,1] -> hasil:", secondLargest([2,2,1]));
 // Tes 2: semua angka sama, juara 2 tidak ada. Harus null
 console.log("Tes 2 [5, 5, 5]       -> hasil:", secondLargest([5, 5, 5]), "| seharusnya: null");
 // Tes 3: elemen cuma satu, juara 2 tidak ada. Harus null
