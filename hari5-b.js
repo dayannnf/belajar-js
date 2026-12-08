@@ -4,7 +4,7 @@ function jumlahGanjil(arr) {
 let hasil =0;
     //buat perulangan for dengan nilai i = 0,mengulang sebanyak arr.length,i increment
 for (let i = 0; i < arr.length; i++) {
-    //percabangan if dengan kondisi jika arr[i] % 2 === 1 menentukan ganjil atau genapnya nilai arr[i] 
+    //percabangan if dengan kondisi jika arr[i] % 2 !== 0 menentukan ganjil atau genapnya nilai arr[i] 
     if (arr[i] % 2 !== 0) {
     //maka akan menjalankan hasil = hasil + arr[i] untuk menjumlahkan angka ganjil 
         hasil = hasil +arr[i]
@@ -24,6 +24,6 @@ console.log(jumlahGanjil([]));
 
     //jumlahGanjil([7]), 7 ganjil hasilnya 7
 console.log(jumlahGanjil([7]));
-
+ //jumlahGanjil([-3,2]), -3 ganjil hasilnya -3
 console.log(jumlahGanjil([-3,2]));
 
